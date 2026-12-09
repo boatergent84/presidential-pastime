@@ -32,6 +32,14 @@ export type President = {
   sources?: HistoricalSource[];
 };
 
+export function getPresidentNumberLabel(
+  president: Pick<President, "slug" | "number">
+): string {
+  if (president.slug === "donald-trump") return "45 & 47";
+  if (president.slug === "grover-cleveland") return "22 & 24";
+  return String(president.number);
+}
+
 export const presidents: President[] = [
   {
     name: "Abraham Lincoln",
