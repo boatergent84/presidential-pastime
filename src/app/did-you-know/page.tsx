@@ -22,7 +22,7 @@ const stories = [
       "While vacationing in Plains, Georgia, President Carter regularly organized softball games involving members of his Secret Service security detail. Unlike presidents who mainly watched baseball from the stands, Carter was an enthusiastic participant on the field.",
     source: "White House Historical Archives",
     sourceUrl:
-      "https://georgewbush-whitehouse.archives.gov/baseball/photoessay/14.html",
+      "https://www.whitehousehistory.org/jimmy-carter-and-sports",
     profile: "/presidents/jimmy-carter",
   },
 
