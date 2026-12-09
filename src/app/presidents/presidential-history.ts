@@ -657,13 +657,12 @@ export const presidentialHistory: Record<
   "dwight-d-eisenhower": {
     events: [
       {
-        date: "Early 1910s",
+        date: "1909",
         image: "https://commons.wikimedia.org/wiki/Special:FilePath/%28Photograph_of_Dwight_D._Eisenhower_with_His_High_School_Baseball_Team%29_-_DPLA_-_b9d7d52a60d839b184f2e2fc6d43150f.jpg?width=960",
-        sourceUrl: "https://commons.wikimedia.org/wiki/File:%28Photograph_of_Dwight_D._Eisenhower_with_His_High_School_Baseball_Team%29_-_DPLA_-_b9d7d52a60d839b184f2e2fc6d43150f.jpg",
-        title: "Eisenhower's Semiprofessional Baseball Days",
+        title: "Eisenhower on His High School Baseball Team",
         description:
-          "Before becoming president, Dwight Eisenhower played baseball as a young man in Kansas. He later acknowledged playing for money under an assumed name, a detail that raised questions about his amateur athletic eligibility at West Point.",
-        sourceUrl: "https://www.eisenhowerlibrary.gov/",
+          "A 1909 photograph shows Eisenhower as a member of the Abilene, Kansas, High School baseball team. He later acknowledged playing semiprofessional baseball under an assumed name, a detail that raised questions about his amateur athletic eligibility at West Point.",
+        sourceUrl: "https://commons.wikimedia.org/wiki/File:%28Photograph_of_Dwight_D._Eisenhower_with_His_High_School_Baseball_Team%29_-_DPLA_-_b9d7d52a60d839b184f2e2fc6d43150f.jpg",
       },
       {
         date: "April 16, 1953",
