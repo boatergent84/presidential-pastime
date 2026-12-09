@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getPresident, presidents } from "../presidents-data";
+import { getPresident, getPresidentNumberLabel, presidents } from "../presidents-data";
 import { presidentialHistory } from "../presidential-history";
 import { presidentialQuotes } from "../presidential-quotes";
 
@@ -155,7 +155,7 @@ export default async function PresidentPage({
               </svg>
               <div className="h-[240px] w-[240px] shrink-0 overflow-hidden rounded-full border border-[#102c44] p-[2px]">
               <div className="h-full w-full overflow-hidden rounded-full border border-[#c9b98c] bg-[#e8dfca]">
-                {president.portrait ? <img src={president.portrait} alt={`Portrait of ${president.name}`} className={`h-full w-full object-cover object-top ${president.slug === "calvin-coolidge" ? "scale-125" : president.slug === "benjamin-harrison" ? "scale-125 -translate-y-3" : president.slug === "theodore-roosevelt" ? "!object-center" : ""}`} /> : <div className="flex h-full items-center justify-center font-serif text-5xl">{president.slug === "donald-trump" ? "45 & 47" : president.number}</div>}
+                {president.portrait ? <img src={president.portrait} alt={`Portrait of ${president.name}`} className={`h-full w-full object-cover object-top ${president.slug === "calvin-coolidge" ? "scale-125" : president.slug === "benjamin-harrison" ? "scale-125 -translate-y-3" : president.slug === "theodore-roosevelt" ? "!object-center" : ""}`} /> : <div className="flex h-full items-center justify-center font-serif text-5xl">{getPresidentNumberLabel(president)}</div>}
               </div>
             </div>
             </div>
@@ -168,10 +168,10 @@ export default async function PresidentPage({
           <div>
             <p className="text-xs font-bold uppercase tracking-[0.3em] text-[#a4282d]">Presidential Baseball Profile</p>
             <h1 className="mt-2 font-serif text-5xl font-bold leading-tight md:text-6xl">{president.name}</h1>
-            <p className="mt-2 font-serif text-xl italic text-[#59636b]">President No. {president.slug === "donald-trump" ? "45 & 47" : president.number} • {president.years}</p>
+            <p className="mt-2 font-serif text-xl italic text-[#59636b]">President No. {getPresidentNumberLabel(president)} • {president.years}</p>
             <p className="mt-6 max-w-3xl text-lg leading-8 text-[#3f4b55]">{["grover-cleveland", "abraham-lincoln", "andrew-johnson", "ulysses-s-grant", "rutherford-b-hayes", "james-a-garfield", "chester-a-arthur", "benjamin-harrison", "william-mckinley", "theodore-roosevelt", "woodrow-wilson", "warren-g-harding", "calvin-coolidge", "herbert-hoover", "franklin-d-roosevelt", "harry-s-truman", "dwight-d-eisenhower", "john-f-kennedy", "lyndon-b-johnson", "richard-nixon", "gerald-ford", "jimmy-carter", "ronald-reagan", "george-h-w-bush", "bill-clinton", "george-w-bush", "barack-obama", "donald-trump", "joe-biden"].includes(president.slug) ? null : president.overview}</p>
             <div className="mt-7 grid max-w-3xl grid-cols-2 gap-3 md:grid-cols-4">
-              {[["President", `No. ${president.slug === "donald-trump" ? "45 & 47" : president.number}`], ["Years", president.years], ["Baseball Era", president.baseballEra], ["Throwing Hand", ({
+              {[["President", `No. ${getPresidentNumberLabel(president)}`], ["Years", president.years], ["Baseball Era", president.baseballEra], ["Throwing Hand", ({
     "joe-biden": "Right",
     "william-howard-taft": "Right",
     "donald-trump": "Right",
