@@ -79,14 +79,12 @@ export const presidentialHistory: Record<
       },
       {
         date: "July 23, 2020",
-        image: "/trump-world-series-2019-final.jpg",
         title: "Baseball Returns During the Pandemic",
         description:
           "Major League Baseball began its delayed 60-game regular season under special health protocols during Trump's first presidency.",
       },
       {
         date: "January 20, 2025",
-        image: "/trump-yankees-2025.jpg",
         title: "A Second Presidential Baseball Era",
         description:
           "Trump began his second, nonconsecutive presidency, extending his presidential baseball history into another era of Major League Baseball.",
@@ -136,7 +134,7 @@ export const presidentialHistory: Record<
     events: [
       {
         date: "July 10, 1962",
-        image: "https://upload.wikimedia.org/wikipedia/commons/f/fd/President_John_F._Kennedy_Throws_the_First_Pitch_of_the_1962_Baseball_Season.jpg",
+        image: "https://upload.wikimedia.org/wikipedia/commons/6/67/President_attends_the_32nd_All-Star_Baseball_Game%2C_throws_out_first_ball._Speaker_of_the_House_John_W._McCormack..._-_NARA_-_194250.jpg",
         title: "All-Star Game at D.C. Stadium",
         description:
           "Kennedy attended the Major League Baseball All-Star Game in Washington.",
@@ -170,7 +168,6 @@ export const presidentialHistory: Record<
     events: [
       {
         date: "1874",
-        image: "/grant-red-stockings-lithograph.jpg",
         title: "A Young Baseball Player at Davidson College",
         description:
           "Long before reaching the White House, Woodrow Wilson played baseball at Davidson College in North Carolina. He later attended Princeton, where he served as an assistant manager of the baseball team.",
@@ -238,7 +235,6 @@ export const presidentialHistory: Record<
       },
       {
         date: "1923",
-        image: "/wilson-world-series-1915.jpg",
         title: "A Sterling-Silver Polo Grounds Season Pass",
         description:
           "After his presidency, Wilson received an unusual sterling-silver New York Giants season pass for the Polo Grounds. The circular pass resembled a baseball and bore Wilson's name. It was later donated to the National Baseball Hall of Fame and Museum.",
@@ -525,7 +521,6 @@ export const presidentialHistory: Record<
       },
       {
         date: "January 23, 1937",
-        image: "/fdr-green-light-letter-1942.jpg",
         title: "Roosevelt Describes His Ideal Baseball Game",
         description:
           "In a letter to the Baseball Writers' Association of America, Roosevelt described his preference for high-scoring games and exciting action over low-scoring pitchers' duels. The letter provides an unusually personal glimpse into his enthusiasm for baseball.",
@@ -672,7 +667,6 @@ export const presidentialHistory: Record<
       },
       {
         date: "April 16, 1953",
-        image: "/eisenhower-opening-day-1957.jpg",
         title: "Eisenhower's First Presidential Opening Day",
         description:
           "President Eisenhower continued the ceremonial first-pitch tradition at Griffith Stadium in Washington during his first spring in the White House.",
@@ -680,7 +674,6 @@ export const presidentialHistory: Record<
       },
       {
         date: "1955",
-        image: "/eisenhower-jackie-robinson-1957.jpg",
         title: "Brooklyn's Historic World Series Victory",
         description:
           "During Eisenhower's presidency, the Brooklyn Dodgers defeated the New York Yankees to win their first World Series championship. Jackie Robinson, Duke Snider, and Roy Campanella helped make the victory a landmark in baseball history.",
@@ -728,7 +721,6 @@ export const presidentialHistory: Record<
       },
       {
         date: "1960",
-        image: "/eisenhower-opening-day-1957.jpg",
         title: "Eisenhower's Final Baseball Season as President",
         description:
           "In Eisenhower's final year in office, Bill Mazeroski's dramatic Game 7 home run gave the Pittsburgh Pirates a World Series victory over the New York Yankees. It closed an extraordinary decade of baseball history.",
@@ -760,7 +752,6 @@ export const presidentialHistory: Record<
       },
       {
         date: "April 9, 1965",
-        image: "/lbj-opening-day-1964.jpg",
         title: "The Astrodome Opens in Houston",
         description:
           "President Johnson and Lady Bird Johnson attended an exhibition between the Houston Astros and New York Yankees at the newly opened Astrodome. Mickey Mantle hit the stadium's first home run.",
@@ -776,7 +767,6 @@ export const presidentialHistory: Record<
       },
       {
         date: "April 6, 1967",
-        image: "/lbj-gil-hodges-1965.jpg",
         title: "Hank Aaron Visits the White House",
         description:
           "President Johnson welcomed baseball stars including Hank Aaron, Brooks Robinson, Joe Torre, and Harmon Killebrew to the Oval Office during a presentation of annual major league baseball passes.",
@@ -784,7 +774,6 @@ export const presidentialHistory: Record<
       },
       {
         date: "April 10, 1967",
-        image: "/lbj-opening-day-1964.jpg",
         title: "Johnson's Final Presidential Opening Day Pitch",
         description:
           "Johnson threw the ceremonial first pitch as the Washington Senators opened their season against the New York Yankees. New York won 8–0.",
@@ -792,7 +781,6 @@ export const presidentialHistory: Record<
       },
       {
         date: "April 10, 1968",
-        image: "/lbj-opening-day-1964.jpg",
         title: "Opening Day Amid National Mourning",
         description:
           "Following the assassination of Martin Luther King Jr., President Johnson did not attend Washington's Opening Day game. Vice President Hubert Humphrey represented the administration instead.",
@@ -836,7 +824,6 @@ export const presidentialHistory: Record<
       },
       {
         date: "1969",
-        image: "/nixon-opening-day-1969.jpg",
         title: "Baseball Enters the Divisional Era",
         description:
           "During Nixon's first year in office, Major League Baseball expanded to 24 teams and introduced divisional play and League Championship Series. The changes transformed the pennant race and created a new postseason structure.",
@@ -852,7 +839,6 @@ export const presidentialHistory: Record<
       },
       {
         date: "July 22, 1969",
-        image: "/nixon-all-star-1970.jpg",
         title: "Nixon Welcomes Baseball Legends to the White House",
         description:
           "Nixon hosted a White House reception celebrating professional baseball's centennial. More than 400 guests attended, including Joe DiMaggio, Mickey Mantle, Roberto Clemente, and Pete Rose. The gathering brought generations of baseball stars together at the Executive Mansion.",
@@ -860,7 +846,6 @@ export const presidentialHistory: Record<
       },
       {
         date: "1970",
-        image: "/nixon-anaheim-1973.jpg",
         title: "Nixon Visits Anaheim Stadium",
         description:
           "President Nixon attended a game between the Washington Senators and California Angels at Anaheim Stadium. The contest lasted 11 innings, with Washington defeating California 11–10.",
@@ -876,7 +861,6 @@ export const presidentialHistory: Record<
       },
       {
         date: "1971",
-        image: "/nixon-opening-day-1969.jpg",
         title: "Washington Loses the Senators",
         description:
           "Following the 1971 season, the Washington Senators relocated to Arlington, Texas, becoming the Texas Rangers. The departure ended major-league baseball in the nation's capital until 2005 and changed the presidential Opening Day tradition.",
@@ -924,7 +908,6 @@ export const presidentialHistory: Record<
     events: [
       {
         date: "1957",
-        image: "/ford.jpg",
         title: "Ford Hits a Congressional Baseball Grand Slam",
         description:
           "Long before becoming president, Congressman Gerald Ford played catcher for the Republican team in the Congressional Baseball Game. In 1957, he hit an inside-the-park grand slam, although his team ultimately lost.",
@@ -933,7 +916,6 @@ export const presidentialHistory: Record<
       },
       {
         date: "February 6, 1975",
-        image: "/ford-all-star-1976.jpg",
         title: "Ford Writes to Baseball Commissioner Bowie Kuhn",
         description:
           "President Ford wrote to Commissioner Bowie Kuhn praising Major League Baseball's Drug Education and Prevention Program. The letter is preserved among the National Baseball Hall of Fame's presidential baseball artifacts.",
@@ -942,7 +924,6 @@ export const presidentialHistory: Record<
       },
       {
         date: "December 1975",
-        image: "/ford-mickey-mantle-1976.jpg",
         title: "Baseball's Free Agency Revolution Begins",
         description:
           "During Ford's presidency, an arbitration ruling involving pitchers Andy Messersmith and Dave McNally helped dismantle baseball's longstanding reserve-clause system. The decision paved the way for modern free agency and transformed player contracts.",
@@ -1011,7 +992,6 @@ export const presidentialHistory: Record<
     events: [
       {
         date: "April 8, 1974",
-        image: "/carter-hank-aaron-1978.jpg",
         title: "Witnessing Hank Aaron's 715th Home Run",
         description:
           "While serving as governor of Georgia, Jimmy Carter attended the Atlanta Braves game in which Hank Aaron hit his 715th career home run, surpassing Babe Ruth's longstanding major-league record. The historic moment connected Carter with one of baseball's most celebrated achievements.",
@@ -1038,7 +1018,6 @@ export const presidentialHistory: Record<
       },
       {
         date: "October 17, 1979",
-        image: "/carter-pirates-white-house-1980.jpg",
         title: "Celebrating with Willie Stargell and the Pirates",
         description:
           "After Pittsburgh's World Series victory, Carter visited the Pirates' clubhouse and celebrated with star Willie Stargell. The moment was captured by White House photographers and preserved in the National Archives.",
@@ -1087,7 +1066,6 @@ export const presidentialHistory: Record<
       },
       {
         date: "June 7, 1934",
-        image: "https://iconicauctions.com/ItemImages/000046/46407d_lg.jpeg",
         title: "The Famous Radio Broadcast That Went Silent",
         description:
           "While recreating a Cubs–Cardinals game, Reagan lost his telegraph feed during a ninth-inning at-bat involving Billy Jurges and Dizzy Dean. To keep listeners entertained, he improvised nearly twelve minutes of foul balls until the transmission returned. The story became one of his favorite baseball anecdotes.",
@@ -1096,7 +1074,6 @@ export const presidentialHistory: Record<
       },
       {
         date: "1952",
-        image: "/reagan-opening-day-1986.jpg",
         title: "Playing Grover Cleveland Alexander in The Winning Team",
         description:
           "Reagan starred as Hall of Fame pitcher Grover Cleveland Alexander in the Warner Bros. baseball film The Winning Team, opposite Doris Day. The role connected his acting career with one of the most celebrated pitchers of baseball's early twentieth century.",
@@ -1230,7 +1207,6 @@ export const presidentialHistory: Record<
       },
       {
         date: "April 6, 1992",
-        image: "/bush41-opening-day-1989.jpg",
         title: "Opening Oriole Park at Camden Yards",
         description:
           "Bush delivered the ceremonial first pitch for the inaugural regular-season game at Oriole Park at Camden Yards. The Baltimore Orioles defeated the Cleveland Indians, 2–0, as the ballpark began a new era in stadium architecture.",
@@ -1359,7 +1335,6 @@ export const presidentialHistory: Record<
       },
       {
         date: "June 30, 1999",
-        image: "/clinton-opening-day-1996.jpg",
         title: "A Presidential Visit to Wrigley Field",
         description:
           "Clinton attended a Chicago Cubs game at Wrigley Field, where Sammy Sosa hit a game-winning home run against the Milwaukee Brewers.",
@@ -1368,7 +1343,6 @@ export const presidentialHistory: Record<
       },
       {
         date: "April 15, 2000",
-        image: "/clinton-opening-day-1993.jpg",
         title: "Baseball in San Francisco",
         description:
           "President Clinton and his daughter Chelsea attended a San Francisco Giants game against the Arizona Diamondbacks, continuing his appearances at major league ballparks.",
