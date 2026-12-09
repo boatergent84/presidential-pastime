@@ -69,7 +69,7 @@ export const presidentialQuotes: Record<string, PresidentialQuote> = {
     text: "The forgotten men and women of our country will be forgotten no longer.",
     attribution: "Donald Trump",
     source: "First Inaugural Address",
-    sourceUrl: "https://www.govinfo.gov/features/presidential-inaugural-addresses",
+    sourceUrl: "https://www.govinfo.gov/content/pkg/DCPD-201700058/html/DCPD-201700058.htm",
     baseball: false,
   },
   "joe-biden": {
@@ -202,7 +202,7 @@ export const presidentialQuotes: Record<string, PresidentialQuote> = {
     text: "I will live and lead by these principles: to advance my convictions with civility, to pursue the public interest with courage.",
     attribution: "George W. Bush \u00b7 2001",
     source: "Inaugural Address",
-    sourceUrl: "https://www.presidency.ucsb.edu/documents/presidential-documents-archive-guidebook/inaugural-addresses",
+    sourceUrl: "https://georgewbush-whitehouse.archives.gov/news/press/text/inaugural-address.html",
     baseball: false,
   },
   "barack-obama": {
