@@ -45,7 +45,7 @@ const stories = [
     story:
       "Wilson and Edith Galt attended a World Series game in Philadelphia in October 1915. Their appearance drew attention beyond the baseball diamond, bringing a presidential romance into the national spotlight.",
     source: "White House Historical Archive",
-    sourceUrl: "https://georgewbush-whitehouse.archives.gov/baseball/text/",
+    sourceUrl: "https://georgewbush-whitehouse.archives.gov/baseball/photoessay/03.html",
     profile: "/presidents/woodrow-wilson",
   },
   {
