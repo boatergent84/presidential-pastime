@@ -76,7 +76,7 @@ export const presidentialQuotes: Record<string, PresidentialQuote> = {
     text: "This is America's day. This is democracy's day.",
     attribution: "Joe Biden",
     source: "Inaugural Address",
-    sourceUrl: "https://www.govinfo.gov/features/presidential-inaugural-addresses",
+    sourceUrl: "https://www.govinfo.gov/content/pkg/DCPD-202100048/html/DCPD-202100048.htm",
     baseball: false,
   },
   "andrew-johnson": {
