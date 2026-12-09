@@ -580,7 +580,6 @@ export const presidentialHistory: Record<
     events: [
       {
         date: "1945",
-        image: "https://s3.amazonaws.com/NARAprodstorage/lz/presidential-libraries/truman/photographs/64/64-58-1.jpg",
         title: "Baseball Welcomes the Return of Peace",
         description:
           "Following the end of World War II, President Truman's baseball appearances became symbols of the country's return to peacetime. He attended a Washington baseball game shortly after Japan's surrender, renewing the presidential connection to the national pastime.",
@@ -659,7 +658,8 @@ export const presidentialHistory: Record<
     events: [
       {
         date: "Early 1910s",
-        image: "https://eisenhowerfoundation.net/sites/default/files/styles/hero_image_lg/public/2024-05/eisenhower%20youth%20baseball.jpeg?itok=_R_2Rc6F",
+        image: "https://commons.wikimedia.org/wiki/Special:FilePath/%28Photograph_of_Dwight_D._Eisenhower_with_His_High_School_Baseball_Team%29_-_DPLA_-_b9d7d52a60d839b184f2e2fc6d43150f.jpg?width=960",
+        sourceUrl: "https://commons.wikimedia.org/wiki/File:%28Photograph_of_Dwight_D._Eisenhower_with_His_High_School_Baseball_Team%29_-_DPLA_-_b9d7d52a60d839b184f2e2fc6d43150f.jpg",
         title: "Eisenhower's Semiprofessional Baseball Days",
         description:
           "Before becoming president, Dwight Eisenhower played baseball as a young man in Kansas. He later acknowledged playing for money under an assumed name, a detail that raised questions about his amateur athletic eligibility at West Point.",
@@ -788,11 +788,11 @@ export const presidentialHistory: Record<
       },
       {
         date: "1968",
-        image: "https://goldenrankings.com/Baseball%20Pictures%202/Ultimate%20Games/1968%20World%20Series/1968DetroitTigers.jpg",
+        image: "https://commons.wikimedia.org/wiki/Special:FilePath/Detroit_Tigers_1968_World_Series_Champions.jpg?width=960",
         title: "The Detroit Tigers Win the World Series",
         description:
           "During Johnson's final full year as president, the Detroit Tigers defeated the St. Louis Cardinals in seven games, led by Mickey Lolich and Denny McLain. The championship became one of the defining baseball moments of the decade.",
-        sourceUrl: "https://baseballhall.org/",
+        sourceUrl: "https://commons.wikimedia.org/wiki/File:Detroit_Tigers_1968_World_Series_Champions.jpg",
       },
     ],
     sources: [
