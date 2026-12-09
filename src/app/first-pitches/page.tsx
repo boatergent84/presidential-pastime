@@ -30,7 +30,7 @@ const facts = [
   { label: "DATE", value: "April 14, 1910" },
   { label: "PRESIDENT", value: "William Howard Taft" },
   { label: "BALLPARK", value: "National Park, Washington" },
-  { label: "ATTENDANCE", value: "12,226" },
+  { label: "ATTENDANCE", value: "14,000" },
 ];
 
 const moments = [
